@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Med_Bilel_Mabrouk_TP4</string>
+    <string name="btn_envoyer">Envoyer</string>
+    <string name="hint_email">Entrez votre email</string>
+    <string name="hint_nom">Entrez votre nom</string>
+    <string name="hint_prenom">Entrez votre prénom</string>
+    <string name="label_email">Email :</string>
+    <string name="label_nom">Nom :</string>
+    <string name="label_prenom">Prénom :</string>
+    <style name="Base.Theme.Med_Bilel_Mabrouk_TP4" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+    <style name="Theme.Med_Bilel_Mabrouk_TP4" parent="Base.Theme.Med_Bilel_Mabrouk_TP4"/>
+</resources>

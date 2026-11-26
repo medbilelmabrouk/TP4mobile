@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnsend
+id mail
+id main
+id nom
+id prenom
+id tvWelcome
+id welcome_root
+layout activity_main
+layout welcom_activity
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string btn_envoyer
+string hint_email
+string hint_nom
+string hint_prenom
+string label_email
+string label_nom
+string label_prenom
+style Base.Theme.Med_Bilel_Mabrouk_TP4
+style Theme.Med_Bilel_Mabrouk_TP4
+xml backup_rules
+xml data_extraction_rules

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Med_Bilel_Mabrouk_TP4</string>
+    <string name="label_nom">Nom :</string>
+    <string name="label_prenom">Prénom :</string>
+    <string name="label_email">Email :</string>
+    <string name="hint_nom">Entrez votre nom</string>
+    <string name="hint_prenom">Entrez votre prénom</string>
+    <string name="hint_email">Entrez votre email</string>
+    <string name="btn_envoyer">Envoyer</string>
+</resources>

@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Med_Bilel_Mabrouk_TP4" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.Med_Bilel_Mabrouk_TP4" parent="Base.Theme.Med_Bilel_Mabrouk_TP4" />
+</resources>
